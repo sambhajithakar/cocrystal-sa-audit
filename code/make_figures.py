@@ -79,9 +79,25 @@ ax.plot([lo, hi], [lo, hi], ls="--", lw=0.8, color=MUTED, zorder=1)
 ax.text(6.2, 7.6, "identity", fontsize=6.5, color=MUTED,
         ha="center", va="bottom", rotation=41, rotation_mode="anchor")
 
+# Revision 1: intervals propagated from the printed precision (code/revision_tests.py, T)
+_rev = os.path.join(AUDIT, "revision_results.json")
+REV = json.load(open(_rev)) if os.path.isfile(_rev) else None
+IV = {}
+if REV:
+    nm = {"CBZ-SLC": ("Carbamazepine", "Salicylic acid"), "DNZ-VAN": ("Danazol", "Vanillin"),
+          "PXC-SAC": ("Piroxicam", "Saccharin"), "IND-SAC": ("Indomethacin", "Saccharin")}
+    for t in REV["T_harmonization_with_precision"]["pairs"]:
+        IV[nm[t["pair"]]] = t
 for r in pts:
     printed = r["SR_drug_provenance"] == "printed"
     col = BLUE if printed else AMBER
+    t = IV.get((r["drug"], r["coformer"]))
+    if t:
+        ox, oy = t["observed_interval"], t["predicted_interval"]
+        ax.errorbar(r["observed_reduction"], r["predicted_reduction"],
+                    xerr=[[r["observed_reduction"] - ox[0]], [ox[1] - r["observed_reduction"]]],
+                    yerr=[[r["predicted_reduction"] - oy[0]], [oy[1] - r["predicted_reduction"]]],
+                    fmt="none", ecolor=col, elinewidth=0.8, capsize=2, zorder=2)
     ax.plot(r["observed_reduction"], r["predicted_reduction"],
             marker="o", ms=5.5, mew=1.1,
             mfc=col if printed else "white", mec=col,
@@ -100,7 +116,10 @@ for r in pts:
     # than printed on top of one another.
     leader = dict(arrowprops=dict(arrowstyle="-", lw=0.5, color=MUTED,
                                   shrinkA=1, shrinkB=3)) if abs(dx) > 30 else {}
-    ax.annotate(f"{t}\n{r['relative_discrepancy_pct']}%",
+    iv = IV.get((r["drug"], r["coformer"]))
+    dtxt = (f"{iv['discrepancy_interval_pct'][0]:g}\u2013{iv['discrepancy_interval_pct'][1]:g}%"
+            if iv else f"{r['relative_discrepancy_pct']}%")
+    ax.annotate(f"{t}\n{dtxt}",
                 (r["observed_reduction"], r["predicted_reduction"]),
                 textcoords="offset points", xytext=(dx, dy),
                 fontsize=6.5, color=INK, ha=ha, va="center", linespacing=1.25,
@@ -144,6 +163,40 @@ if nopred:
 fig.savefig(os.path.join(FIGDIR, "figure2_harmonization.pdf"))
 fig.savefig(os.path.join(FIGDIR, "figure2_harmonization.png"), dpi=600)
 plt.close(fig)
+
+# ----------------------------------------------------------------- Figure 3 (revision 1)
+if REV:
+    Vt = REV["V_tween80_check"]
+    fig, ax = plt.subplots(figsize=(6.4, 3.6))
+    lab3 = {"4-hydroxybenzoic acid": "DNZ\u2013HBA", "Vanillin": "DNZ\u2013VAN"}
+    ys = []
+    for i, c in enumerate(Vt["per_cocrystal"]):
+        for j, (key, pkey, col, mfc, txt) in enumerate((
+                ("interval_eps1", "SR_drug_inferred_eps1", AMBER, "white", "\u03b5 = 1 (as submitted)"),
+                ("interval_with_eps_pred", "SR_drug_inferred_with_eps_pred", BLUE, BLUE,
+                 "\u03b5 predicted by the source from K$_s^{\\mathrm{coformer}}$"))):
+            y = 2 * i + 0.55 * j
+            ys.append((y, f"{lab3[c['coformer']]}, {txt}"))
+            lo3, hi3 = c[key]
+            ax.plot([lo3, hi3], [y, y], color=col, lw=1.6, solid_capstyle="butt")
+            ax.plot(c[pkey], y, marker="o", ms=5, mfc=mfc, mec=col, mew=1.1, ls="none")
+    ax.axvline(20000, color=INK, lw=0.9, ls="--")
+    ax.text(20000 * 1.04, min(y for y, _ in ys) - 0.35, "printed SR$_{\\mathrm{drug}}$ \u2248 20,000\n(150 mM Tween 80)",
+            fontsize=6.5, va="center", ha="left", color=INK)
+    ax.set_xscale("log"); ax.set_xlim(2000, 40000)
+    from matplotlib.ticker import FixedLocator as _FL, FixedFormatter as _FF, NullLocator as _NL
+    ax.xaxis.set_major_locator(_FL([2000, 5000, 10000, 20000, 40000]))
+    ax.xaxis.set_major_formatter(_FF(["2,000", "5,000", "10,000", "20,000", "40,000"]))
+    ax.xaxis.set_minor_locator(_NL())
+    ax.set_yticks([y for y, _ in ys]); ax.set_yticklabels([t for _, t in ys], fontsize=7)
+    ax.set_ylim(-0.9, max(y for y, _ in ys) + 0.5); ax.invert_yaxis()
+    ax.set_xlabel("danazol SR$_{\\mathrm{drug}}$ in Tween 80, inferred from SA$_{\\mathrm{aq}}$/SA$_{\\mathrm{Tween}}$")
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    ax.grid(True, axis="x", which="major", lw=0.35, color="#dddddd", zorder=0)
+    fig.savefig(os.path.join(FIGDIR, "figure3_tween80_check.pdf"))
+    fig.savefig(os.path.join(FIGDIR, "figure3_tween80_check.png"), dpi=600)
+    plt.close(fig)
 
 # ----------------------------------------------------------------- Figure 1
 fig, ax = plt.subplots(figsize=(8.6, 4.3))
@@ -199,4 +252,4 @@ fig.savefig(os.path.join(FIGDIR, "figure1_data_model.pdf"))
 fig.savefig(os.path.join(FIGDIR, "figure1_data_model.png"), dpi=600)
 plt.close(fig)
 
-print("figure1_data_model.pdf/.png and figure2_harmonization.pdf/.png written to", os.path.normpath(FIGDIR))
+print("figure1, figure2 and (with revision results) figure3 written to", os.path.normpath(FIGDIR))

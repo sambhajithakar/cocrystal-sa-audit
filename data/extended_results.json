@@ -242,13 +242,13 @@
           "2_denominator": 1.0,
           "3_stoichiometry": 1.0,
           "4_medium": 1.0,
-          "6_pH": 0.46,
-          "7_temperature": 0.85,
+          "6_pH": 0.62,
+          "7_temperature": 1.0,
           "8_measured_or_derived": 1.0
         },
-        "mean_completeness": 0.9,
+        "mean_completeness": 0.95,
         "micellar_rows": 6,
-        "surfactant_concentration_reported": 1,
+        "surfactant_concentration_reported": 3,
         "prints_SR_drug": false
       },
       {
@@ -304,9 +304,9 @@
       }
     ],
     "n_sources": 6,
-    "corpus_mean_completeness": 0.9,
+    "corpus_mean_completeness": 0.91,
     "micellar_rows_total": 43,
-    "micellar_rows_with_concentration": 26,
+    "micellar_rows_with_concentration": 28,
     "sources_printing_SR_drug": 1
   }
 }

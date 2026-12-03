@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sambhajithakar/cocrystal-sa-audit/schema/cocrystal_performance_record.schema.json",
+  "title": "Cocrystal solution-performance record",
+  "description": "One reported value of cocrystal solution performance, with the fields of the eleven-item minimum reporting standard. A record is one (system x conditions x quantity) observation, never one drug-coformer pair. Version 1.0 (revision 1).",
+  "type": "object",
+  "required": ["record_id", "system", "quantity", "value", "denominator", "medium", "pH",
+               "temperature", "provenance", "source"],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {"type": "string", "description": "Stable identifier within a dataset."},
+    "system": {
+      "type": "object",
+      "required": ["drug", "stoichiometry"],
+      "additionalProperties": false,
+      "properties": {
+        "drug": {"$ref": "#/$defs/compound"},
+        "coformer": {"oneOf": [{"$ref": "#/$defs/compound"}, {"type": "null"}],
+                     "description": "null for drug-only quantities (SR_drug)."},
+        "stoichiometry": {"type": ["string", "null"], "pattern": "^[0-9]+:[0-9]+$",
+                          "description": "Drug:coformer molar ratio, e.g. '1:1'. Item 3. null only for drug-only quantities."}
+      }
+    },
+    "quantity": {
+      "type": "object",
+      "required": ["kind", "defining_equation"],
+      "additionalProperties": false,
+      "description": "Item 1. The physical quantity, not the label the source used.",
+      "properties": {
+        "kind": {"enum": ["SA_same_medium", "SA_model_denominator", "ratio_mixed_media",
+                          "SR_cocrystal", "SR_drug", "peak_supersaturation", "K_eu"]},
+        "defining_equation": {"type": "string",
+                              "description": "As used by the source, e.g. 'S_cc,T / S_drug,T in the same medium'."},
+        "label_in_source": {"type": "string", "description": "The symbol or name the source printed (e.g. 'SA')."}
+      }
+    },
+    "value": {
+      "description": "Item 1/5. Exactly as printed. A point, a range across a stated variable, or a value with uncertainty. Never a midpoint of a range.",
+      "oneOf": [
+        {"type": "object", "required": ["type", "as_printed", "point"], "additionalProperties": false,
+         "properties": {"type": {"const": "point"}, "as_printed": {"type": "string"},
+                        "point": {"type": "number"},
+                        "uncertainty": {"type": ["number", "null"]},
+                        "uncertainty_kind": {"enum": ["SD", "SE", "CI95", "range", "unstated", null]},
+                        "printed_decimals": {"type": "integer", "minimum": 0,
+                                             "description": "Digits after the decimal point as printed, so precision can be propagated."}}},
+        {"type": "object", "required": ["type", "as_printed", "min", "max", "varies_with"], "additionalProperties": false,
+         "properties": {"type": {"const": "range"}, "as_printed": {"type": "string"},
+                        "min": {"type": "number"}, "max": {"type": "number"},
+                        "varies_with": {"enum": ["pH", "surfactant_concentration", "temperature", "time", "other"]},
+                        "varies_over": {"type": "string", "description": "e.g. 'pH 1-5'."}}}
+      ]
+    },
+    "denominator": {
+      "type": "object", "required": ["species", "medium_same_as_numerator"], "additionalProperties": false,
+      "description": "Item 2. Which solubility, of which species, in which medium.",
+      "properties": {
+        "species": {"enum": ["drug", "cocrystal_same_in_reference_medium", "drug_in_reference_medium",
+                             "drug_model_computed", "drug_at_eutectic", "not_applicable"]},
+        "medium_same_as_numerator": {"type": ["boolean", "null"]},
+        "description": {"type": "string"}
+      }
+    },
+    "medium": {
+      "type": "object", "required": ["name", "class"], "additionalProperties": false,
+      "description": "Items 4 and 5.",
+      "properties": {
+        "name": {"type": "string"},
+        "class": {"enum": ["neat-aqueous", "neat-aqueous-buffer", "surfactant-micellar",
+                           "biorelevant-micellar", "lipid", "polymer", "unstated"]},
+        "buffer": {"type": ["string", "null"]},
+        "solubilizing_agents": {
+          "type": "array",
+          "description": "Empty array = explicit statement of none.",
+          "items": {"type": "object", "required": ["identity", "concentration", "unit"], "additionalProperties": false,
+                    "properties": {"identity": {"type": "string"},
+                                   "concentration": {"type": ["number", "null"]},
+                                   "unit": {"enum": ["mM", "% w/v", "% w/w", "mg/mL", "x CMC", "not stated"]}}}
+        },
+        "reference_medium": {"type": ["string", "null"],
+                             "description": "Medium against which solubilization ratios are taken."}
+      }
+    },
+    "pH": {
+      "type": "object", "required": ["status"], "additionalProperties": false,
+      "description": "Item 6. Nominal and equilibrium (eutectic) pH kept apart.",
+      "properties": {
+        "status": {"enum": ["stated", "not_stated_at_value", "not_applicable"]},
+        "nominal": {"type": ["number", "null"]},
+        "equilibrium": {"type": ["number", "null"]},
+        "as_printed": {"type": "string"}
+      }
+    },
+    "temperature": {
+      "type": "object", "required": ["status"], "additionalProperties": false,
+      "description": "Item 7.",
+      "properties": {"status": {"enum": ["stated", "not_stated_at_value"]},
+                     "celsius": {"type": ["number", "null"]}, "as_printed": {"type": "string"}}
+    },
+    "provenance": {
+      "type": "object", "required": ["status"], "additionalProperties": false,
+      "description": "Items 8 and 9.",
+      "properties": {
+        "status": {"enum": ["measured", "model_derived", "third_party_quoted"]},
+        "model": {"type": ["string", "null"], "description": "Required in practice when status = model_derived."},
+        "original_study": {"type": ["string", "null"], "description": "DOI of the study a quoted value comes from (item 9)."}
+      }
+    },
+    "eutectic": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "description": "Item 10. For eutectic-based values.",
+      "properties": {
+        "unique": {"type": ["boolean", "null"]},
+        "composition_used": {"type": ["string", "null"],
+                             "description": "Which eutectic composition the value refers to when not unique."},
+        "drug_conc_mM": {"type": ["number", "null"]}, "coformer_conc_mM": {"type": ["number", "null"]},
+        "solid_phases_confirmed": {"type": ["boolean", "null"]}
+      }
+    },
+    "SR_drug": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "description": "Item 11. The drug solubilization ratio in this record's medium relative to medium.reference_medium.",
+      "properties": {"value": {"type": "number"}, "uncertainty": {"type": ["number", "null"]},
+                     "status": {"enum": ["printed", "derived_from_eutectic", "not_reported"]}}
+    },
+    "source": {
+      "type": "object", "required": ["doi", "locator"], "additionalProperties": false,
+      "properties": {"doi": {"type": "string"},
+                     "locator": {"type": "string", "description": "Table, figure, section or page."},
+                     "version_read": {"type": "string"}}
+    }
+  },
+  "$defs": {
+    "compound": {
+      "type": "object", "required": ["name"], "additionalProperties": false,
+      "properties": {"name": {"type": "string"}, "inchikey": {"type": ["string", "null"],
+                     "pattern": "^[A-Z]{14}-[A-Z]{10}-[A-Z]$"}, "smiles": {"type": ["string", "null"]}}
+    }
+  }
+}
