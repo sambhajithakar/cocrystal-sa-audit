@@ -87,7 +87,7 @@ spreads.sort(key=lambda d: -d["fold_spread"])
 out["within_pair_within_definition_spreads"] = spreads
 
 # --- 3. Same pair, same paper, different reporting choice ---
-cbz_nic = [r for r in usable if r["coformer"] == "Nicotinamide" and r["definition_class"] == "D5"]
+cbz_nic = [r for r in usable if r["coformer"] == "Nicotinamide" and r["definition_class"] in ("D1", "D5")]
 water_row = [numeric(r)[0] for r in cbz_nic if r["medium_class"] == "neat-aqueous"]
 out["CBZ_NIC_same_paper_eutectic_choice"] = {
     "values_in_neat_water": sorted(water_row),

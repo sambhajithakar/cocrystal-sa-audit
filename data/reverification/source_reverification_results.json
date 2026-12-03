@@ -1,0 +1,67 @@
+{
+  "status": "source re-verification check; not certified as an independent human extraction; no agreement statistic computed",
+  "rows_compared": 66,
+  "value_disagreements_after_format_normalization": [
+    "R002",
+    "R056",
+    "R057",
+    "R059",
+    "R060"
+  ],
+  "definition_class_disagreements": [
+    "R002",
+    "R012",
+    "R028",
+    "R043",
+    "R056",
+    "R057",
+    "R058",
+    "R059",
+    "R060",
+    "R063",
+    "R064",
+    "R065",
+    "R066"
+  ],
+  "quantity_level_disagreements": [
+    "R002",
+    "R028",
+    "R043",
+    "R056",
+    "R057",
+    "R059",
+    "R060"
+  ],
+  "stoichiometry_disagreements": [
+    "R044",
+    "R061",
+    "R062"
+  ],
+  "resolution": {
+    "R002": "unresolved: K_eu 0.4 (audit) vs ratio 1 (sheet); publisher PDF not re-read; row flagged, used in no test",
+    "R012": "retained: D2 vs D1x is a provenance difference within the same quantity (Q1)",
+    "R028": "corrected: class D5 -> D1 (numerator and denominator both in water)",
+    "R043": "corrected: class D5 -> D1 (numerator and denominator both in water)",
+    "R044": "retained: stoichiometry recorded as not stated because the quoted value carries none; the pair is 1:1 elsewhere in the source",
+    "R056": "retained: same four printed numbers, assigned to rows in a different order (ordinal hint)",
+    "R057": "retained: same four printed numbers, assigned to rows in a different order (ordinal hint)",
+    "R058": "retained: D8 vs D1x is a provenance difference within the same quantity (Q1)",
+    "R059": "corrected: 25 C per Fig. 26 caption; value mapping differs only by the ordinal hint",
+    "R060": "corrected: 25 C per Fig. 26 caption; value mapping differs only by the ordinal hint",
+    "R063": "corrected: medium is buffer per Fig. 12 caption of the review; D8 vs D1x is a provenance difference within Q1 (primary source is ref 27)",
+    "R064": "corrected: medium is buffer per Fig. 12 caption of the review; D8 vs D1x is a provenance difference within Q1 (primary source is ref 27)",
+    "R065": "corrected: 150 mM Tween 80, pH 5.0 per Fig. 12 caption and Table 4 footnote a; D8 vs D1x is a provenance difference within Q1 (primary source is ref 27)",
+    "R066": "corrected: 150 mM Tween 80, pH 5.0 per Fig. 12 caption and Table 4 footnote a; D8 vs D1x is a provenance difference within Q1 (primary source is ref 27)"
+  },
+  "audit_rows_corrected": [
+    "R028",
+    "R043",
+    "R059",
+    "R060",
+    "R063",
+    "R064",
+    "R065",
+    "R066"
+  ],
+  "audit_values_changed": []
+}

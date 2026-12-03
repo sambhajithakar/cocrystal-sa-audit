@@ -233,3 +233,24 @@ rather than a web lookup. No structure was written from memory.
   for extractable values. Eight of the twenty are co-authored by N. Rodriguez-Hornedo.
 - Verbatim quotations removed from the deposit (sources/kuminek2016_verbatim_quotes.md replaced
   by sources/kuminek2016_locators.md; quoted sentence in rows R063-R066 notes replaced by a locator).
+
+## Revision 1: source re-verification check (3 December 2026)
+
+A sheet was returned on the blinded second-extraction template. It states that it was prepared for
+source verification and is not certified as an independent human extraction, so it is used only as
+a re-verification check and no agreement statistic is computed. All 66 rows were compared
+(`code/source_reverification.py`, output `data/reverification/source_reverification_results.json`)
+and every substantive disagreement was re-checked against the publication.
+
+Corrections made:
+- R028, R043 (Li 2013): class D5 -> D1. Both are neat-water values, so numerator and denominator are
+  in the same medium.
+- R063-R066 (Kuminek 2016 ADDR): the review prints the Tween 80 conditions, 150 mM at pH 5.0, in the
+  Figure 12 caption and the Table 4 footnote a, and states that the SA values are in buffer. The
+  original extraction used a text version without captions and had recorded these as not stated.
+- R059, R060: 25 °C is printed in the Figure 26 caption.
+
+Retained: the four PXC-SAC numbers (52, 37, 3, 14) were found by both readings and differ only in
+row order, because of the ordinal hint. D2/D8 vs D1x on R012, R058 and R063-R066 is a provenance
+difference within one quantity. R002 (K_eu 0.4 vs a ratio of 1 in the sheet) is unresolved without
+re-reading the publisher PDF; the row is used in no test. No printed value in the audit changed.

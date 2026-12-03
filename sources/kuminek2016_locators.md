@@ -21,6 +21,14 @@ on and where a reader finds it in the source.
 | K_eu = 4.8 (water) and 0.6 (1% SLS) for CBZ-SLC — rows R052, R053 | Section 6.3.1 |
 | Eutectic constants as the most important measurable cocrystal property | Section 8 (Conclusions) |
 
+## Kuminek 2016 Adv Drug Deliv Rev 101:143-166 (PMC4910885): conditions found in captions during revision 1
+
+| What is relied on | Locator in the source |
+|---|---|
+| Tween 80 aqueous solution, 150 mM, pH 5.0, for the danazol SA values; SA values given in buffer with and without solubilizing agent | Figure 12 caption |
+| Tween 80 (150 mM, pH 5.0) for DNZ | Table 4, footnote a |
+| PXC-SAC dissolution in FeSSIF and buffer at 25 °C | Figure 26 caption |
+
 ## Lipert MP, Rodríguez-Hornedo N. Mol Pharm 2015;12(10):3535-3546. doi:10.1021/acs.molpharmaceut.5b00111 (PMC5109980, author manuscript) — read during revision 1
 
 | What is relied on | Locator in the source |

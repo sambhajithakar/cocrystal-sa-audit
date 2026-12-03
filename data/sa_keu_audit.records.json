@@ -1636,7 +1636,7 @@
    "stoichiometry": "1:1"
   },
   "quantity": {
-   "kind": "ratio_mixed_media",
+   "kind": "SA_same_medium",
    "defining_equation": "S_cc/S_CBZ,aq (table header)",
    "label_in_source": "solubility_ratio"
   },
@@ -1650,7 +1650,7 @@
   },
   "denominator": {
    "species": "drug",
-   "medium_same_as_numerator": false,
+   "medium_same_as_numerator": true,
    "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
   },
   "medium": {
@@ -2575,7 +2575,7 @@
    "stoichiometry": "1:1"
   },
   "quantity": {
-   "kind": "ratio_mixed_media",
+   "kind": "SA_same_medium",
    "defining_equation": "S_cc/S_CBZ,aq, text only; lowest total CBZ in Region II",
    "label_in_source": "solubility_ratio"
   },
@@ -2589,7 +2589,7 @@
   },
   "denominator": {
    "species": "drug",
-   "medium_same_as_numerator": false,
+   "medium_same_as_numerator": true,
    "description": "aqueous drug solubility"
   },
   "medium": {
@@ -3576,8 +3576,8 @@
    "equilibrium": null
   },
   "temperature": {
-   "status": "not_stated_at_value",
-   "as_printed": "not stated",
+   "status": "stated",
+   "as_printed": "25 C",
    "celsius": null
   },
   "provenance": {
@@ -3586,7 +3586,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.x dissolution discussion",
+   "locator": "Sec 4.x dissolution discussion; Fig. 26 caption",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  },
@@ -3639,8 +3639,8 @@
    "equilibrium": null
   },
   "temperature": {
-   "status": "not_stated_at_value",
-   "as_printed": "not stated",
+   "status": "stated",
+   "as_printed": "25 C",
    "celsius": null
   },
   "provenance": {
@@ -3649,7 +3649,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.x dissolution discussion",
+   "locator": "Sec 4.x dissolution discussion; Fig. 26 caption",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  },
@@ -3805,7 +3805,7 @@
    "description": "S_drug in the same medium"
   },
   "medium": {
-   "name": "aqueous media (not further specified)",
+   "name": "buffer (Fig. 12 caption: SA in buffer with and without solubilizing agents); text says aqueous media",
    "class": "neat-aqueous",
    "solubilizing_agents": []
   },
@@ -3826,7 +3826,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.2 text",
+   "locator": "Sec 4.2 text; Fig. 12 caption",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  },
@@ -3862,7 +3862,7 @@
    "description": "S_drug in the same medium"
   },
   "medium": {
-   "name": "aqueous media (not further specified)",
+   "name": "buffer (Fig. 12 caption: SA in buffer with and without solubilizing agents); text says aqueous media",
    "class": "neat-aqueous",
    "solubilizing_agents": []
   },
@@ -3883,7 +3883,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.2 text",
+   "locator": "Sec 4.2 text; Fig. 12 caption",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  },
@@ -3924,15 +3924,15 @@
    "solubilizing_agents": [
     {
      "identity": "Tween 80",
-     "concentration": null,
-     "unit": "not stated"
+     "concentration": 150.0,
+     "unit": "mM"
     }
    ]
   },
   "pH": {
-   "status": "not_stated_at_value",
-   "as_printed": "not stated",
-   "nominal": null,
+   "status": "stated",
+   "as_printed": "5.0",
+   "nominal": 5.0,
    "equilibrium": null
   },
   "temperature": {
@@ -3946,7 +3946,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.2 text",
+   "locator": "Sec 4.2 text; conditions in Fig. 12 caption and Table 4 footnote a",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  },
@@ -3987,15 +3987,15 @@
    "solubilizing_agents": [
     {
      "identity": "Tween 80",
-     "concentration": null,
-     "unit": "not stated"
+     "concentration": 150.0,
+     "unit": "mM"
     }
    ]
   },
   "pH": {
-   "status": "not_stated_at_value",
-   "as_printed": "not stated",
-   "nominal": null,
+   "status": "stated",
+   "as_printed": "5.0",
+   "nominal": 5.0,
    "equilibrium": null
   },
   "temperature": {
@@ -4009,7 +4009,7 @@
   "SR_drug": null,
   "source": {
    "doi": "10.1016/j.addr.2016.04.022",
-   "locator": "Sec 4.2 text",
+   "locator": "Sec 4.2 text; conditions in Fig. 12 caption and Table 4 footnote a",
    "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
   }
  }

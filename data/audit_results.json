@@ -29,8 +29,8 @@
     "surfactant-micellar",
     "unstated"
   ],
-  "rows_with_no_stated_pH": 28,
-  "rows_with_no_stated_temperature": 15,
+  "rows_with_no_stated_pH": 26,
+  "rows_with_no_stated_temperature": 13,
   "within_pair_within_definition_spreads": [
     {
       "drug": "Nevirapine",
@@ -59,7 +59,7 @@
       "max": 770.0,
       "fold_spread": 77.0,
       "what_varies": [
-        "none",
+        "5.0",
         "not stated"
       ],
       "source": "Kuminek 2016 Adv Drug Deliv Rev 101:143-166"
@@ -74,7 +74,7 @@
       "max": 370.0,
       "fold_spread": 61.7,
       "what_varies": [
-        "none",
+        "5.0",
         "not stated"
       ],
       "source": "Kuminek 2016 Adv Drug Deliv Rev 101:143-166"
@@ -141,25 +141,12 @@
       "drug": "Carbamazepine",
       "coformer": "Nicotinamide",
       "stoich": "1:1",
-      "definition_class": "D5",
-      "n_values": 16,
+      "definition_class": "D1",
+      "n_values": 2,
       "min": 130.0,
-      "max": 348.0,
-      "fold_spread": 2.7,
+      "max": 319.0,
+      "fold_spread": 2.5,
       "what_varies": [
-        "0.076 mM",
-        "0.35 mM (CMC 5.5 mM)",
-        "0.76 mM",
-        "1.5 mM",
-        "1.7 mM",
-        "10.4 mM",
-        "17.3 mM",
-        "2.3 mM",
-        "3.5 mM",
-        "3.8 mM",
-        "34.7 mM",
-        "6.7 mM (Sec 2.2.1 says 6.9 mM)",
-        "7.6 mM",
         "water",
         "water-based NIC phase solubility"
       ],
@@ -194,6 +181,32 @@
         "4.37 +/- 0.02 at equilibrium"
       ],
       "source": "Lipert 2015 J Pharm Sci 104(12):4153-4163"
+    },
+    {
+      "drug": "Carbamazepine",
+      "coformer": "Nicotinamide",
+      "stoich": "1:1",
+      "definition_class": "D5",
+      "n_values": 14,
+      "min": 294.0,
+      "max": 348.0,
+      "fold_spread": 1.2,
+      "what_varies": [
+        "0.076 mM",
+        "0.35 mM (CMC 5.5 mM)",
+        "0.76 mM",
+        "1.5 mM",
+        "1.7 mM",
+        "10.4 mM",
+        "17.3 mM",
+        "2.3 mM",
+        "3.5 mM",
+        "3.8 mM",
+        "34.7 mM",
+        "6.7 mM (Sec 2.2.1 says 6.9 mM)",
+        "7.6 mM"
+      ],
+      "source": "Li 2013 Pharmaceutics 5(4):508-524"
     }
   ],
   "CBZ_NIC_same_paper_eutectic_choice": {

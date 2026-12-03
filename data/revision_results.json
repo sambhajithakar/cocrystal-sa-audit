@@ -140,6 +140,7 @@
         "S1"
       ],
       "independent (Li, Qiao, Wang)": [
+        "D1",
         "D5",
         "D5x"
       ]
@@ -475,14 +476,14 @@
           "2": 1.0,
           "3": 1.0,
           "4": 1.0,
-          "5": 0.62,
-          "6": 0.31,
-          "7": 0.0,
+          "5": 0.77,
+          "6": 0.46,
+          "7": 0.15,
           "8": 1.0,
           "11": 0.0
         },
-        "core7_mean": 0.76,
-        "all11_mean": 0.66,
+        "core7_mean": 0.8,
+        "all11_mean": 0.71,
         "items_applicable": [
           "1",
           "2",
@@ -580,8 +581,8 @@
         ]
       }
     ],
-    "corpus_core7_mean": 0.88,
-    "corpus_all11_mean": 0.79,
+    "corpus_core7_mean": 0.89,
+    "corpus_all11_mean": 0.8,
     "item_totals": {
       "1": {
         "applicable_rows": 66,
@@ -601,15 +602,15 @@
       },
       "5": {
         "applicable_rows": 66,
-        "satisfied": 45
+        "satisfied": 47
       },
       "6": {
         "applicable_rows": 66,
-        "satisfied": 36
+        "satisfied": 38
       },
       "7": {
         "applicable_rows": 66,
-        "satisfied": 40
+        "satisfied": 42
       },
       "8": {
         "applicable_rows": 66,
@@ -637,9 +638,9 @@
     }
   },
   "C_strict_counts": {
-    "no_pH_at_value": 30,
-    "no_temperature_at_value": 26,
+    "no_pH_at_value": 28,
+    "no_temperature_at_value": 24,
     "micellar_rows": 43,
-    "micellar_rows_with_concentration": 26
+    "micellar_rows_with_concentration": 28
   }
 }
