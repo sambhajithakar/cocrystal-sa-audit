@@ -144,12 +144,10 @@ Routes tried and their outcomes:
 
 ### A definitional find that matters more than the missing values
 
-The landing page states verbatim that the thesis concerns
-
-> "Cocrystal eutectic constants (Keu), the ratio of solution **activities** of cocrystal
-> components at the eutectic"
-
-and that **"More than forty eutectic constants are presented."**
+The landing page abstract (locator: Deep Blue record 2027.42/76018, abstract, first and last
+sentences; quotation replaced by this locator in revision 1) describes K_eu as a ratio of solution
+**activities** of the cocrystal components at the eutectic, and states that more than forty
+eutectic constants are presented.
 
 **This is a fifth, previously unrecorded incompatibility.** The thesis defines K_eu as a ratio of
 solution *activities*; Kuminek 2016 and Huang 2019 define and use it as a ratio of *total
@@ -212,3 +210,26 @@ were located by exact-structure search on the OPSIN output (CHEMBL539648 and CHE
 latter carrying the ChEMBL preferred name PARABEN). Network routes to PubChem, the NCI resolver
 and UniChem were all refused by the environment's proxy; this is why a local parser was used
 rather than a web lookup. No structure was written from memory.
+
+---
+
+## Revision 1 (2026-12-03)
+
+- Lipert MP, Rodriguez-Hornedo N. Mol Pharm 2015;12(10):3535-3546, doi 10.1021/acs.molpharmaceut.5b00111,
+  read in full from PMC5109980 (author manuscript) via the PubMed full-text service. It is the
+  primary source behind audit rows R063-R066 (danazol cocrystals, water vs Tween 80): Figure 7
+  caption gives 150 mM Tween 80, pH 5.0. Nine printed values with locators are in
+  data/validation_lipert2015_molpharm.csv. The 66-row audit table is not extended; the values are
+  used only to test the inverse inference (code/revision_tests.py, section V).
+- Good 2010 thesis and Good & Rodriguez-Hornedo 2010 Cryst Growth Des: still not obtained from this
+  environment (host unreachable / paywall). The authors are seeking copies through library and author routes.
+- Re-executable PubMed query, run 2026-12-03 (Title/Abstract):
+  (cocrystal[Title/Abstract] OR cocrystals[Title/Abstract] OR co-crystal[Title/Abstract]) AND
+  ("solubility advantage"[Title/Abstract] OR "eutectic constant"[Title/Abstract] OR "eutectic constants"[Title/Abstract])
+  -> 20 records. PMIDs: 27137109, 36884008, 37188904, 30397585, 41483828, 31318567, 32815731,
+  31278719, 33675927, 31945451, 32531350, 26207517, 27042997, 30482019, 28349342, 41825721,
+  28989017, 43093706, 29680958, 39566698. Four are audited sources (27137109, 31318567, 27042997,
+  28989017), one is the revision-1 validation source (26207517); the other fifteen were not screened
+  for extractable values. Eight of the twenty are co-authored by N. Rodriguez-Hornedo.
+- Verbatim quotations removed from the deposit (sources/kuminek2016_verbatim_quotes.md replaced
+  by sources/kuminek2016_locators.md; quoted sentence in rows R063-R066 notes replaced by a locator).

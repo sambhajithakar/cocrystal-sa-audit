@@ -1,0 +1,4016 @@
+[
+ {
+  "record_id": "R001",
+  "system": {
+   "drug": {
+    "name": "Indomethacin",
+    "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "K_eu",
+   "defining_equation": "[coformer]_eu/[drug]_eu (total molar) ; for 1:1, K_eu = SA^2",
+   "label_in_source": "K_eu"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "642",
+   "point": 642.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_at_eutectic",
+   "medium_same_as_numerator": true,
+   "description": "[drug] at eutectic"
+  },
+  "medium": {
+   "name": "Brij 99 / Myrj 52 / SLS solutions; text ties it to SA_aq=25 at pH 2.1 with no drug solubilization",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Brij 99 / Myrj 52 / SLS solutions; text ties it to SA_aq=25 at pH 2.1 with no drug solubilization",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "2.1 (0.2 M phosphate buffer)",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.2 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1021/acs.molpharmaceut.9b00501",
+   "locator": "Results, 'Quantitative predictive model'",
+   "version_read": "NIHMS author manuscript"
+  }
+ },
+ {
+  "record_id": "R002",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "K_eu",
+   "defining_equation": "for 2:1, K_eu = 0.5*(S_c/S_d)^3 ; NOT SA^2",
+   "label_in_source": "K_eu"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.4",
+   "point": 0.4,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_at_eutectic",
+   "medium_same_as_numerator": true,
+   "description": "[drug] at eutectic"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not printed in that sentence",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Results, pH_max paragraph",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R003",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Maleic acid",
+    "inchikey": "VZCYOOQTPOCHFL-UPHRSURJSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cocrystal/S_drug, eutectic-based equilibrium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "3",
+   "point": 3.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "1",
+   "nominal": 1.0,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Results, after Table 2",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R004",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Maleic acid",
+    "inchikey": "VZCYOOQTPOCHFL-UPHRSURJSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cocrystal/S_drug, eutectic-based equilibrium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "20",
+   "point": 20.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "2",
+   "nominal": 2.0,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Results, after Table 2",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R005",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Maleic acid",
+    "inchikey": "VZCYOOQTPOCHFL-UPHRSURJSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cocrystal/S_drug, eutectic-based equilibrium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "900",
+   "point": 900.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "5",
+   "nominal": 5.0,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Results, after Table 2",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R006",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Maleic acid",
+    "inchikey": "VZCYOOQTPOCHFL-UPHRSURJSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cc/S_drug equilibrium calculation",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "range",
+   "as_printed": "3.4-906 over pH 1-5",
+   "min": 3.4,
+   "max": 906.0,
+   "varies_with": "pH",
+   "varies_over": "pH 1-5"
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "1-5",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 (maleic acid: footnote d)",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R007",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cc/S_drug equilibrium calculation",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "range",
+   "as_printed": "0.9-47 over pH 1-5",
+   "min": 0.9,
+   "max": 47.0,
+   "varies_with": "pH",
+   "varies_over": "pH 1-5"
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "1-5",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 (maleic acid: footnote d)",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R008",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cc/S_drug equilibrium calculation",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "range",
+   "as_printed": "0.6-11 over pH 1-5",
+   "min": 0.6,
+   "max": 11.0,
+   "varies_with": "pH",
+   "varies_over": "pH 1-5"
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same aqueous medium"
+  },
+  "medium": {
+   "name": "aqueous",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "1-5",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 (maleic acid: footnote d)",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R009",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Maleic acid",
+    "inchikey": "VZCYOOQTPOCHFL-UPHRSURJSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "third-party value quoted inside Kuminek 2016 (originally Caira et al.)",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "5.3",
+   "point": 5.3,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "unstated; drug solubility used was at 37 C"
+  },
+  "medium": {
+   "name": "not stated",
+   "class": "unstated",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "drug solubility at 37 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "third_party_quoted"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 col 'pH ?', footnote e",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R010",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "third-party value quoted inside Kuminek 2016 (originally Caira et al.)",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.4",
+   "point": 1.4,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "unstated; drug solubility used was at 37 C"
+  },
+  "medium": {
+   "name": "not stated",
+   "class": "unstated",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "drug solubility at 37 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "third_party_quoted"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 col 'pH ?', footnote e",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R011",
+  "system": {
+   "drug": {
+    "name": "Nevirapine",
+    "inchikey": "NQDJXKOVJZTUJA-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "third-party value quoted inside Kuminek 2016 (originally Caira et al.)",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.1",
+   "point": 1.1,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "unstated; drug solubility used was at 37 C"
+  },
+  "medium": {
+   "name": "not stated",
+   "class": "unstated",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "drug solubility at 37 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "third_party_quoted"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1039/c6cc00898d",
+   "locator": "Table 2 col 'pH ?', footnote e",
+   "version_read": "author manuscript (PMC)"
+  }
+ },
+ {
+  "record_id": "R012",
+  "system": {
+   "drug": {
+    "name": "Indomethacin",
+    "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "S_cocrystal/S_drug, molar",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "25",
+   "point": 25.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in pH 2.1 buffer"
+  },
+  "medium": {
+   "name": "pH 2.1 buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "2.1",
+   "nominal": 2.1,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1021/acs.molpharmaceut.9b00501",
+   "locator": "Introduction para 2; Results",
+   "version_read": "NIHMS author manuscript"
+  }
+ },
+ {
+  "record_id": "R013",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.41",
+   "point": 0.41,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 1.27 / interfacial 1.27",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R014",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.50",
+   "point": 0.5,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 2.16 / interfacial 2.15",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R015",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.74",
+   "point": 0.74,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 3.02 / interfacial 2.78",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R016",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.89",
+   "point": 0.89,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 4.03 / interfacial 3.00",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R017",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.92",
+   "point": 0.92,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 5.97 / interfacial 3.03",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R018",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.92",
+   "point": 0.92,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 400.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 7.66 / interfacial 3.03",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R019",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.54",
+   "point": 0.54,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 44.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 1.15 / interfacial 1.15",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R020",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.51",
+   "point": 0.51,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 44.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 3.08 / interfacial 2.97",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R021",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.70",
+   "point": 0.7,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 44.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 5.05 / interfacial 3.65",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R022",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.70",
+   "point": 0.7,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 44.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 5.99 / interfacial 3.66",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R023",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_model_denominator",
+   "defining_equation": "SA = S_cc/S_R (their Eq. 3), S_R = S_0(1+K_sR[m])",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.70",
+   "point": 0.7,
+   "printed_decimals": 2,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_model_computed",
+   "medium_same_as_numerator": true,
+   "description": "S_R = drug solubility in the SAME surfactant medium, COMPUTED from a model"
+  },
+  "medium": {
+   "name": "aqueous SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 44.0,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "bulk 7.49 / interfacial 3.66",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "model_derived"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.xphs.2017.09.014",
+   "locator": "Table 1 (SAC) / Table 2 (SLC)",
+   "version_read": "PMC5732061"
+  }
+ },
+ {
+  "record_id": "R024",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal-to-drug solubility ratio in the same medium; NO formula printed",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "12 times",
+   "point": 12.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the SAME medium"
+  },
+  "medium": {
+   "name": "pH 5.00 acetate buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "4.37 +/- 0.02 at equilibrium",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Discussion, carbamazepine paragraph",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R025",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal-to-drug solubility ratio in the same medium; NO formula printed",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "9 times",
+   "point": 9.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the SAME medium"
+  },
+  "medium": {
+   "name": "FeSSIF",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "bile salt + lecithin",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "4.29 +/- 0.02 at equilibrium",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Discussion, carbamazepine paragraph",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R026",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Vanillin",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "solubility advantage, text only; no formula printed",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "393 times",
+   "point": 393.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "not spelled out in the sentence"
+  },
+  "medium": {
+   "name": "pH 5.00 acetate buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "4.96 +/- 0.01 at equilibrium",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Discussion, danazol paragraph",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R027",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Vanillin",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "solubility advantage, text only; no formula printed",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "13 times",
+   "point": 13.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "not spelled out in the sentence"
+  },
+  "medium": {
+   "name": "FeSSIF",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "bile salt + lecithin",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "5.00 +/- 0.01 at equilibrium",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Discussion, danazol paragraph",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R028",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "319",
+   "point": 319.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2 water row + Sec 3.3",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R029",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "302",
+   "point": 302.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 0.35,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R030",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "319",
+   "point": 319.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 1.7,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R031",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "332",
+   "point": 332.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 3.5,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R032",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "340",
+   "point": 340.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 6.7,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R033",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "333",
+   "point": 333.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 10.4,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R034",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "348",
+   "point": 348.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 17.3,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R035",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "319",
+   "point": 319.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + SLS",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 34.7,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R036",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "315",
+   "point": 315.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 0.076,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R037",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "319",
+   "point": 319.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 0.76,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R038",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "335",
+   "point": 335.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 1.5,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R039",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "334",
+   "point": 334.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 2.3,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R040",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "306",
+   "point": 306.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 3.8,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R041",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "296",
+   "point": 296.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 7.6,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R042",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq (table header)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "294",
+   "point": 294.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "AQUEOUS drug solubility - surfactant appears only in the numerator"
+  },
+  "medium": {
+   "name": "water + Tween 80",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": 17.3,
+     "unit": "mM"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25 +/- 0.5 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Table 2",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R043",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "S_cc/S_CBZ,aq, text only; lowest total CBZ in Region II",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "130",
+   "point": 130.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "aqueous drug solubility"
+  },
+  "medium": {
+   "name": "water-based NIC phase solubility",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "25 +/- 0.5 C (not explicit for this value)",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Sec 3.3 text",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R044",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Nicotinamide",
+    "inchikey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N"
+   },
+   "stoichiometry": null
+  },
+  "quantity": {
+   "kind": "ratio_mixed_media",
+   "defining_equation": "literature value quoted from ref 25 (Good & Rodriguez-Hornedo 2009)",
+   "label_in_source": "solubility_ratio"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "152",
+   "point": 152.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": false,
+   "description": "aqueous drug solubility"
+  },
+  "medium": {
+   "name": "not stated",
+   "class": "unstated",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "third_party_quoted"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.3390/pharmaceutics5040508",
+   "locator": "Sec 3.3 text",
+   "version_read": "PMC3873677"
+  }
+ },
+ {
+  "record_id": "R045",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.03 +/- 0.04",
+   "point": 1.03,
+   "printed_decimals": 2,
+   "uncertainty": 0.04,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R046",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.33 +/- 0.05",
+   "point": 1.33,
+   "printed_decimals": 2,
+   "uncertainty": 0.05,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R047",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "4-aminobenzoic acid (H)",
+    "inchikey": "ALYNCZNDIQEVRV-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "2:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.49 +/- 0.06",
+   "point": 1.49,
+   "printed_decimals": 2,
+   "uncertainty": 0.06,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R048",
+  "system": {
+   "drug": {
+    "name": "Piroxicam",
+    "inchikey": "QYSPLQLAKJAUJT-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.40 +/- 0.03",
+   "point": 1.4,
+   "printed_decimals": 2,
+   "uncertainty": 0.03,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R049",
+  "system": {
+   "drug": {
+    "name": "Indomethacin",
+    "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "4.5 +/- 0.3",
+   "point": 4.5,
+   "printed_decimals": 1,
+   "uncertainty": 0.3,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R050",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Hydroxybenzoic acid",
+    "inchikey": "FJKROLUGYXJWQN-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "23 +/- 3",
+   "point": 23.0,
+   "printed_decimals": 0,
+   "uncertainty": 3.0,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R051",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Vanillin",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SR_cocrystal",
+   "defining_equation": "solubilization ratio of the cocrystal, FeSSIF vs buffer",
+   "label_in_source": "SR_cocrystal_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "24 +/- 4",
+   "point": 24.0,
+   "printed_decimals": 0,
+   "uncertainty": 4.0,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "cocrystal_same_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "same cocrystal in buffer - NOT the drug"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF vs pH 5.00 buffer",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R052",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "K_eu",
+   "defining_equation": "Eq. 19: K_eu is defined as the ratio of coformer to drug ACTIVITIES at the eutectic point, and 'under the assumption of ideal solutions it can be approximated by the concentration ratio'",
+   "label_in_source": "K_eu"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "4.8",
+   "point": 4.8,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_at_eutectic",
+   "medium_same_as_numerator": true,
+   "description": "[drug] at the eutectic (total analytical concentration, as the ideal-solution approximation)"
+  },
+  "medium": {
+   "name": "pure water",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 6.3.1 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R053",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Salicylic acid",
+    "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "K_eu",
+   "defining_equation": "as above (Eq. 19)",
+   "label_in_source": "K_eu"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "0.6",
+   "point": 0.6,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug_at_eutectic",
+   "medium_same_as_numerator": true,
+   "description": "[drug] at the eutectic (total analytical concentration)"
+  },
+  "medium": {
+   "name": "1% sodium lauryl sulfate solution",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "SLS",
+     "concentration": 1.0,
+     "unit": "% w/v"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 6.3.1 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R054",
+  "system": {
+   "drug": {
+    "name": "Indomethacin",
+    "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug at the stated eutectic pH",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "132",
+   "point": 132.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "pH 5 buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "eutectic pH 3.66 (medium nominal pH 5 for the buffer rows)",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R055",
+  "system": {
+   "drug": {
+    "name": "Indomethacin",
+    "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug at the stated eutectic pH",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "24",
+   "point": 24.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "FeSSIF",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "sodium taurocholate + lecithin mixed micelles",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "eutectic pH 3.65 (medium nominal pH 5 for the buffer rows)",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R056",
+  "system": {
+   "drug": {
+    "name": "Piroxicam",
+    "inchikey": "QYSPLQLAKJAUJT-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug at the stated eutectic pH",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "52",
+   "point": 52.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "pH 5 buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "eutectic pH 3.64 (medium nominal pH 5 for the buffer rows)",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R057",
+  "system": {
+   "drug": {
+    "name": "Piroxicam",
+    "inchikey": "QYSPLQLAKJAUJT-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug at the stated eutectic pH",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "37",
+   "point": 37.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "FeSSIF",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "sodium taurocholate + lecithin mixed micelles",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "eutectic pH 3.79 (medium nominal pH 5 for the buffer rows)",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R058",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug in water",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "4.4",
+   "point": 4.4,
+   "printed_decimals": 1,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in water"
+  },
+  "medium": {
+   "name": "water",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.2 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R059",
+  "system": {
+   "drug": {
+    "name": "Piroxicam",
+    "inchikey": "QYSPLQLAKJAUJT-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "peak_supersaturation",
+   "defining_equation": "peak supersaturation reached during dissolution",
+   "label_in_source": "peak_supersaturation_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "3",
+   "point": 3.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "not a solubility ratio at equilibrium"
+  },
+  "medium": {
+   "name": "pH 5 buffer",
+   "class": "neat-aqueous-buffer",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R060",
+  "system": {
+   "drug": {
+    "name": "Piroxicam",
+    "inchikey": "QYSPLQLAKJAUJT-UHFFFAOYSA-N"
+   },
+   "coformer": {
+    "name": "Saccharin",
+    "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "peak_supersaturation",
+   "defining_equation": "peak supersaturation reached during dissolution",
+   "label_in_source": "peak_supersaturation_NOT_SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "14",
+   "point": 14.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "not a solubility ratio at equilibrium"
+  },
+  "medium": {
+   "name": "FeSSIF",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "FeSSIF",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.x dissolution discussion",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R061",
+  "system": {
+   "drug": {
+    "name": "Carbamazepine",
+    "inchikey": "FFGPTBGBLSHEPO-UHFFFAOYSA-N"
+   },
+   "coformer": null,
+   "stoichiometry": null
+  },
+  "quantity": {
+   "kind": "SR_drug",
+   "defining_equation": "drug solubilization ratio, FeSSIF relative to pH 5.00 buffer",
+   "label_in_source": "SR_drug"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "1.8 +/- 0.1",
+   "point": 1.8,
+   "printed_decimals": 1,
+   "uncertainty": 0.1,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "drug_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "S_drug in pH 5.00 acetate buffer"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "bile salt + lecithin",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R062",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": null,
+   "stoichiometry": null
+  },
+  "quantity": {
+   "kind": "SR_drug",
+   "defining_equation": "drug solubilization ratio, FeSSIF relative to pH 5.00 buffer",
+   "label_in_source": "SR_drug"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "766 +/- 80",
+   "point": 766.0,
+   "printed_decimals": 0,
+   "uncertainty": 80.0,
+   "uncertainty_kind": "unstated"
+  },
+  "denominator": {
+   "species": "drug_in_reference_medium",
+   "medium_same_as_numerator": false,
+   "description": "S_drug in pH 5.00 acetate buffer"
+  },
+  "medium": {
+   "name": "FeSSIF vs pH 5.00 buffer",
+   "class": "biorelevant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "bile salt + lecithin",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "stated",
+   "as_printed": "see Table 2 of source",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "stated",
+   "as_printed": "25.0 +/- 0.1 C",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1002/jps.24640",
+   "locator": "Table 2",
+   "version_read": "PMC4706795"
+  }
+ },
+ {
+  "record_id": "R063",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "4-hydroxybenzoic acid",
+    "inchikey": null
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug in the stated medium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "770",
+   "point": 770.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "aqueous media (not further specified)",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.2 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R064",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Vanillin",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug in the stated medium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "370",
+   "point": 370.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "aqueous media (not further specified)",
+   "class": "neat-aqueous",
+   "solubilizing_agents": []
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.2 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R065",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "4-hydroxybenzoic acid",
+    "inchikey": null
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug in the stated medium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "10",
+   "point": 10.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "Tween 80 solution",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.2 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ },
+ {
+  "record_id": "R066",
+  "system": {
+   "drug": {
+    "name": "Danazol",
+    "inchikey": "POZRVZJJTULAOH-LHZXLZLDSA-N"
+   },
+   "coformer": {
+    "name": "Vanillin",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+   },
+   "stoichiometry": "1:1"
+  },
+  "quantity": {
+   "kind": "SA_same_medium",
+   "defining_equation": "cocrystal solubility advantage S_cc/S_drug in the stated medium",
+   "label_in_source": "SA"
+  },
+  "value": {
+   "type": "point",
+   "as_printed": "6",
+   "point": 6.0,
+   "printed_decimals": 0,
+   "uncertainty": null,
+   "uncertainty_kind": null
+  },
+  "denominator": {
+   "species": "drug",
+   "medium_same_as_numerator": true,
+   "description": "S_drug in the same medium"
+  },
+  "medium": {
+   "name": "Tween 80 solution",
+   "class": "surfactant-micellar",
+   "solubilizing_agents": [
+    {
+     "identity": "Tween 80",
+     "concentration": null,
+     "unit": "not stated"
+    }
+   ]
+  },
+  "pH": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated",
+   "nominal": null,
+   "equilibrium": null
+  },
+  "temperature": {
+   "status": "not_stated_at_value",
+   "as_printed": "not stated at this value",
+   "celsius": null
+  },
+  "provenance": {
+   "status": "measured"
+  },
+  "SR_drug": null,
+  "source": {
+   "doi": "10.1016/j.addr.2016.04.022",
+   "locator": "Sec 4.2 text",
+   "version_read": "PMC4910885 full text via PubMed MCP; reference markers stripped by extraction"
+  }
+ }
+]

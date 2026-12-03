@@ -1,0 +1,645 @@
+{
+  "P_partition": {
+    "categories": {
+      "eutectic constant": {
+        "n": 4,
+        "rows": [
+          "R001",
+          "R002",
+          "R052",
+          "R053"
+        ]
+      },
+      "SA-like, measured and drug-referenced": {
+        "n": 36,
+        "rows": [
+          "R003",
+          "R004",
+          "R005",
+          "R006",
+          "R007",
+          "R008",
+          "R012",
+          "R024",
+          "R025",
+          "R026",
+          "R027",
+          "R028",
+          "R029",
+          "R030",
+          "R031",
+          "R032",
+          "R033",
+          "R034",
+          "R035",
+          "R036",
+          "R037",
+          "R038",
+          "R039",
+          "R040",
+          "R041",
+          "R042",
+          "R043",
+          "R054",
+          "R055",
+          "R056",
+          "R057",
+          "R058",
+          "R063",
+          "R064",
+          "R065",
+          "R066"
+        ]
+      },
+      "SA-like, third-party (secondary provenance)": {
+        "n": 4,
+        "rows": [
+          "R009",
+          "R010",
+          "R011",
+          "R044"
+        ]
+      },
+      "SA-like, model-derived": {
+        "n": 11,
+        "rows": [
+          "R013",
+          "R014",
+          "R015",
+          "R016",
+          "R017",
+          "R018",
+          "R019",
+          "R020",
+          "R021",
+          "R022",
+          "R023"
+        ]
+      },
+      "cocrystal solubilization ratio (not drug-referenced)": {
+        "n": 7,
+        "rows": [
+          "R045",
+          "R046",
+          "R047",
+          "R048",
+          "R049",
+          "R050",
+          "R051"
+        ]
+      },
+      "peak supersaturation during dissolution (not an equilibrium ratio)": {
+        "n": 2,
+        "rows": [
+          "R059",
+          "R060"
+        ]
+      },
+      "drug solubilization ratio (drug only)": {
+        "n": 2,
+        "rows": [
+          "R061",
+          "R062"
+        ]
+      }
+    },
+    "total": 66,
+    "ingested_as_SA_by_a_naive_collection": 58
+  },
+  "G_concentration": {
+    "values_per_source": {
+      "Li 2013 Pharmaceutics 5(4):508-524": 17,
+      "Lipert 2015 J Pharm Sci 104(12):4153-4163": 13,
+      "Kuminek 2016 Adv Drug Deliv Rev 101:143-166": 13,
+      "Cao 2018 J Pharm Sci 107(1):380-389": 11,
+      "Kuminek 2016 Chem Commun 52(34):5832-5835": 10,
+      "Huang 2019 Mol Pharm 16(9):3887-3895": 2
+    },
+    "per_group": {
+      "co-authored by N. Rodriguez-Hornedo (University of Michigan)": {
+        "sources": 5,
+        "values": 49
+      },
+      "independent (Li, Qiao, Wang)": {
+        "sources": 1,
+        "values": 17
+      }
+    },
+    "definition_classes_per_group": {
+      "co-authored by N. Rodriguez-Hornedo (University of Michigan)": [
+        "D1",
+        "D1x",
+        "D2",
+        "D3",
+        "D4",
+        "D6",
+        "D8",
+        "D9",
+        "K1",
+        "K2",
+        "S1"
+      ],
+      "independent (Li, Qiao, Wang)": [
+        "D5",
+        "D5x"
+      ]
+    },
+    "classes_only_in_independent_source": [
+      "D5",
+      "D5x"
+    ]
+  },
+  "Q_definition_recount": {
+    "criterion": "incompatible = different defining equation or different denominator; provenance suffixes and descriptive variants of one equation are merged",
+    "classes_recorded_for_cocrystal_quantities": 12,
+    "class_to_quantity": {
+      "D1": "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "D1x": "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "D2": "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "D3": "Q2 S_cc/S_R with S_R computed from a solubilization model",
+      "D4": "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "D5": "Q3 S_cc in a micellar medium / S_drug in water (mixed-medium ratio)",
+      "D5x": "Q3 S_cc in a micellar medium / S_drug in water (mixed-medium ratio)",
+      "D6": "Q4 SR_cocrystal (same cocrystal, two media)",
+      "D8": "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "D9": "Q5 peak supersaturation during dissolution",
+      "K1": "Q6 K_eu = [coformer]/[drug] at the eutectic",
+      "K2": "Q6 K_eu = [coformer]/[drug] at the eutectic",
+      "S1": "drug-only supporting quantity (SR_drug)"
+    },
+    "incompatible_quantities": [
+      "Q1 S_cc/S_drug, both in the same medium (equilibrium)",
+      "Q2 S_cc/S_R with S_R computed from a solubilization model",
+      "Q3 S_cc in a micellar medium / S_drug in water (mixed-medium ratio)",
+      "Q4 SR_cocrystal (same cocrystal, two media)",
+      "Q5 peak supersaturation during dissolution",
+      "Q6 K_eu = [coformer]/[drug] at the eutectic"
+    ],
+    "n_incompatible_quantities": 6,
+    "n_appearing_under_an_SA_label_in_the_sources": 3,
+    "note": "K1 and K2 share one definition but map to SA by different powers (SA^2 for 1:1, 0.5 SA^3 for 2:1); they are one quantity on two non-poolable SA scales"
+  },
+  "R_rounding_check": {
+    "rows": [
+      "R001",
+      "R012"
+    ],
+    "K_eu_printed": 642.0,
+    "SA_printed": 25.0,
+    "sqrt_K_eu": 25.338,
+    "K_eu_range_implied_by_SA_to_nearest_unit": [
+      600.25,
+      650.25
+    ],
+    "consistent": true,
+    "conclusion": "SA = 25 printed to two significant figures admits K_eu from 600.25 to 650.25; 642 lies inside, so the two printed values are mutually consistent and the earlier 'discrepancy' flag is withdrawn"
+  },
+  "T_harmonization_with_precision": {
+    "pass_criterion": "observed interval (SA read to nearest unit) overlaps predicted interval (printed SR +/- printed uncertainty)",
+    "pairs": [
+      {
+        "pair": "CBZ-SLC",
+        "rows": [
+          "R024",
+          "R025",
+          "R061"
+        ],
+        "SR_provenance": "printed SR_drug",
+        "kind": "independent test",
+        "observed_point": 1.333,
+        "observed_interval": [
+          1.211,
+          1.471
+        ],
+        "predicted_point": 1.342,
+        "predicted_interval": [
+          1.304,
+          1.378
+        ],
+        "point_discrepancy_pct": 0.6,
+        "discrepancy_interval_pct": [
+          0.0,
+          13.9
+        ],
+        "consistent_within_printed_precision": true
+      },
+      {
+        "pair": "DNZ-VAN",
+        "rows": [
+          "R026",
+          "R027",
+          "R062"
+        ],
+        "SR_provenance": "printed SR_drug",
+        "kind": "independent test",
+        "observed_point": 30.231,
+        "observed_interval": [
+          29.074,
+          31.48
+        ],
+        "predicted_point": 27.677,
+        "predicted_interval": [
+          26.192,
+          29.086
+        ],
+        "point_discrepancy_pct": 8.4,
+        "discrepancy_interval_pct": [
+          0.0,
+          16.8
+        ],
+        "consistent_within_printed_precision": true
+      },
+      {
+        "pair": "PXC-SAC",
+        "rows": [
+          "R056",
+          "R057",
+          "R048"
+        ],
+        "SR_provenance": "SR_drug derived from printed SR_cocrystal",
+        "kind": "comparison of two measured ratios",
+        "observed_point": 1.405,
+        "observed_interval": [
+          1.373,
+          1.438
+        ],
+        "predicted_point": 1.4,
+        "predicted_interval": [
+          1.37,
+          1.43
+        ],
+        "point_discrepancy_pct": 0.4,
+        "discrepancy_interval_pct": [
+          0.0,
+          4.8
+        ],
+        "consistent_within_printed_precision": true
+      },
+      {
+        "pair": "IND-SAC",
+        "rows": [
+          "R054",
+          "R055",
+          "R049"
+        ],
+        "SR_provenance": "SR_drug derived from printed SR_cocrystal",
+        "kind": "comparison of two measured ratios",
+        "observed_point": 5.5,
+        "observed_interval": [
+          5.367,
+          5.638
+        ],
+        "predicted_point": 4.5,
+        "predicted_interval": [
+          4.2,
+          4.8
+        ],
+        "point_discrepancy_pct": 18.2,
+        "discrepancy_interval_pct": [
+          10.6,
+          25.5
+        ],
+        "consistent_within_printed_precision": false
+      }
+    ],
+    "independent_tests": 2,
+    "independent_tests_passing": 2
+  },
+  "E_epsilon_FeSSIF": {
+    "drug": "Danazol",
+    "media": "FeSSIF vs pH 5.00 acetate buffer",
+    "SR_drug": [
+      766.0,
+      80.0
+    ],
+    "per_cocrystal": [
+      {
+        "row": "R050",
+        "coformer": "Hydroxybenzoic acid",
+        "SR_cocrystal": 23.0,
+        "eps_half_point": 0.831,
+        "eps_half_interval": [
+          0.688,
+          0.993
+        ],
+        "eps_point": 0.691
+      },
+      {
+        "row": "R051",
+        "coformer": "Vanillin",
+        "SR_cocrystal": 24.0,
+        "eps_half_point": 0.867,
+        "eps_half_interval": [
+          0.688,
+          1.069
+        ],
+        "eps_point": 0.752
+      }
+    ],
+    "single_eps_half_fit_geometric_mean": 0.849,
+    "single_eps_fit": 0.72,
+    "eps_half_range_consistent_with_both": [
+      0.688,
+      0.993
+    ],
+    "eps_equal_1_consistent_with": [
+      "Vanillin"
+    ],
+    "sign": "measured SR_cocrystal is BELOW the epsilon = 1 prediction; coformer solubilization (eps >= 1) would push it ABOVE, so it cannot explain the residual"
+  },
+  "V_tween80_check": {
+    "medium_identified": "150 mM Tween 80 in pH 5 acetate buffer (V01, V02)",
+    "printed_SR_drug_text": "as high as ... 20,000 (DNZ)",
+    "per_cocrystal": [
+      {
+        "coformer": "4-hydroxybenzoic acid",
+        "observed_reduction": 77.0,
+        "SR_drug_inferred_eps1": 5929,
+        "interval_eps1": [
+          5371,
+          6578
+        ],
+        "eps_pred_used": 3.497,
+        "SR_drug_inferred_with_eps_pred": 20733,
+        "interval_with_eps_pred": [
+          18681,
+          23126
+        ],
+        "SR_drug_from_source_SRcc_over_eps_exp": 19719,
+        "SR_drug_from_reduction_times_printed_SRcc": 20328
+      },
+      {
+        "coformer": "Vanillin",
+        "observed_reduction": 61.67,
+        "SR_drug_inferred_eps1": 3803,
+        "interval_eps1": [
+          3231,
+          4538
+        ],
+        "eps_pred_used": 5.198,
+        "SR_drug_inferred_with_eps_pred": 19768,
+        "interval_with_eps_pred": [
+          16725,
+          23693
+        ],
+        "SR_drug_from_source_SRcc_over_eps_exp": 19652,
+        "SR_drug_from_reduction_times_printed_SRcc": 18500
+      }
+    ],
+    "eps1_intervals_overlap": false,
+    "eps_pred_intervals_overlap": true,
+    "ratio_between_cocrystals_eps1": 1.56,
+    "ratio_between_cocrystals_eps_pred": 1.05,
+    "original_prediction_refuted": true,
+    "factor_by_which_eps1_inference_underestimates_20000": [
+      3.4,
+      5.3
+    ],
+    "eps_pred_intervals_contain_20000": [
+      true,
+      true
+    ],
+    "predicted_SA_T80_from_source_values": {
+      "4-hydroxybenzoic acid": 10.3,
+      "Vanillin": 5.6,
+      "note": "SA_T80 = SA_aq * SR_cc / SR_drug; compare the review's printed 10 and 6"
+    }
+  },
+  "C_completeness_all_items": {
+    "per_source": [
+      {
+        "source": "Li 2013 Pharmaceutics 5(4):508-524",
+        "rows": 17,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.94,
+          "4": 0.94,
+          "5": 0.94,
+          "6": 0.0,
+          "7": 0.94,
+          "8": 1.0,
+          "9": 1.0,
+          "10": 0.5,
+          "11": 0.0
+        },
+        "core7_mean": 0.83,
+        "all11_mean": 0.75,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "source": "Lipert 2015 J Pharm Sci 104(12):4153-4163",
+        "rows": 13,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 0.15,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 1.0,
+          "11": 0.78
+        },
+        "core7_mean": 1.0,
+        "all11_mean": 0.88,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "11"
+        ]
+      },
+      {
+        "source": "Kuminek 2016 Adv Drug Deliv Rev 101:143-166",
+        "rows": 13,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 0.62,
+          "6": 0.31,
+          "7": 0.0,
+          "8": 1.0,
+          "11": 0.0
+        },
+        "core7_mean": 0.76,
+        "all11_mean": 0.66,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "11"
+        ]
+      },
+      {
+        "source": "Cao 2018 J Pharm Sci 107(1):380-389",
+        "rows": 11,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 0.0,
+          "8": 1.0,
+          "11": 0.0
+        },
+        "core7_mean": 0.86,
+        "all11_mean": 0.78,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "11"
+        ]
+      },
+      {
+        "source": "Kuminek 2016 Chem Commun 52(34):5832-5835",
+        "rows": 10,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.7,
+          "5": 0.7,
+          "6": 0.6,
+          "7": 1.0,
+          "8": 1.0,
+          "9": 1.0
+        },
+        "core7_mean": 0.9,
+        "all11_mean": 0.89,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      {
+        "source": "Huang 2019 Mol Pharm 16(9):3887-3895",
+        "rows": 2,
+        "item_fractions_over_applicable_rows": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 0.5,
+          "6": 1.0,
+          "7": 0.5,
+          "8": 1.0,
+          "11": 0.0
+        },
+        "core7_mean": 0.93,
+        "all11_mean": 0.78,
+        "items_applicable": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "11"
+        ]
+      }
+    ],
+    "corpus_core7_mean": 0.88,
+    "corpus_all11_mean": 0.79,
+    "item_totals": {
+      "1": {
+        "applicable_rows": 66,
+        "satisfied": 66
+      },
+      "2": {
+        "applicable_rows": 66,
+        "satisfied": 66
+      },
+      "3": {
+        "applicable_rows": 64,
+        "satisfied": 63
+      },
+      "4": {
+        "applicable_rows": 66,
+        "satisfied": 62
+      },
+      "5": {
+        "applicable_rows": 66,
+        "satisfied": 45
+      },
+      "6": {
+        "applicable_rows": 66,
+        "satisfied": 36
+      },
+      "7": {
+        "applicable_rows": 66,
+        "satisfied": 40
+      },
+      "8": {
+        "applicable_rows": 66,
+        "satisfied": 66
+      },
+      "9": {
+        "applicable_rows": 4,
+        "satisfied": 4
+      },
+      "10": {
+        "applicable_rows": 2,
+        "satisfied": 1
+      },
+      "11": {
+        "applicable_rows": 41,
+        "satisfied": 7
+      }
+    },
+    "rules": {
+      "5": "micellar rows: concentration printed; water/buffer rows: satisfied; unstated medium: not satisfied",
+      "9": "applicable to third-party rows only",
+      "10": "applicable only where a source states the eutectic point is not unique; scored by reading (R028 = 0, R043 = 1)",
+      "11": "applicable to rows in a micellar medium (other than SR_drug rows); satisfied if the same source prints SR_drug for that drug in that medium",
+      "averaging": "per source: mean over applicable items of the fraction of applicable rows satisfying the item; corpus: mean over the six sources"
+    }
+  },
+  "C_strict_counts": {
+    "no_pH_at_value": 30,
+    "no_temperature_at_value": 26,
+    "micellar_rows": 43,
+    "micellar_rows_with_concentration": 26
+  }
+}
